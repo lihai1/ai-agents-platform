@@ -17,7 +17,7 @@ help:
 clean:
 	@echo "Stopping deployment and Cleaning volumes..."
 	docker-compose down -v --remove-orphans || true
-	docker ps -q | xargs -r docker kill || true
+	docker ps -q --filter network=agentic-network | xargs -r docker kill || true
 
 # Build and start all services
 start:

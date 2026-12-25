@@ -68,7 +68,7 @@ This repository is intended to be a strong, opinionated starter for building mic
 
 ### Start Fresh (Recommended)
 
-**Warning**: `make clean-start` stops all containers and destroys persistent data (PostgreSQL volumes). Use it to clear resources and start fresh.
+**Warning**: `make clean-start` stops this project's containers and destroys persistent data (PostgreSQL volumes). Use it to clear resources and start fresh.
 
 ```bash
 # Stop, clean volumes, rebuild, and start
